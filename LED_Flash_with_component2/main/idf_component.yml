@@ -1,0 +1,5 @@
+#yml
+dependencies:
+  LED:
+    git: https://github.com/PhumAkrthum/S66270.git   # เปลี่ยนเป็น url ที่นักศึกษา push ไว้บน git
+    path: LED

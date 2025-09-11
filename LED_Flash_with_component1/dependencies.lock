@@ -1,0 +1,18 @@
+dependencies:
+  LED:
+    component_hash: 4cac6eeb8f90fdf1421253460b4e1ec7620f92d7379ad517e93532d285d61722
+    dependencies: []
+    source:
+      git: https://github.com/PhumAkrthum/S66270.git
+      path: LED
+      type: git
+    version: 55382508d68bffcd7458650f85674b4d5e0e27f6
+  idf:
+    source:
+      type: idf
+    version: 5.5.1
+direct_dependencies:
+- LED
+manifest_hash: 5a7b4c8087042a17feebbb96cd65cdd6bc7388084fe868b9730cb1f9f385c190
+target: esp32
+version: 2.0.0
