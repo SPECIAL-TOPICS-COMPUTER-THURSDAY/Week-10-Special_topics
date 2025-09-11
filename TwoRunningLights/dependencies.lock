@@ -1,0 +1,18 @@
+dependencies:
+  LED:
+    component_hash: 23d5694aca3a4062dd82bf921c5662d9e0a08723274842e711fc24b8b8db5363
+    dependencies: []
+    source:
+      git: https://github.com/mamSupat/Week-10-Special_topics.git
+      path: S66192/LED
+      type: git
+    version: 7fcf0f6c499259e8f559c01b0fc0ca00a9d43fdd
+  idf:
+    source:
+      type: idf
+    version: 5.5.0
+direct_dependencies:
+- LED
+manifest_hash: b51a0cc8de4f6fc781fd9b3a440d806d8641ac9be882b191ffc2c49d766de019
+target: esp32
+version: 2.0.0

@@ -1,0 +1,5 @@
+#yml
+dependencies:
+  LED:
+    git:  https://github.com/mamSupat/Week-10-Special_topics.git # เปลี่ยนเป็น url ที่นักศึกษา push ไว้บน git
+    path: S66192/LED
