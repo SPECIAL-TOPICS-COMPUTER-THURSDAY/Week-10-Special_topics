@@ -18,26 +18,21 @@ const int NUM_LEDS = sizeof(leds) / sizeof(LED);
 extern "C" void app_main(void)
 {
     int i = 0;
-    int direction = 1; // 1 for inwards, -1 for outwards
+    int direction = 1; // 1 for forward, -1 for backward
     while(1)
     {        
-        // Turn all LEDs off first
-        for(int j = 0; j < NUM_LEDS; j++) {
-            leds[j].OFF();
-        }
-
-        // Turn on the two corresponding LEDs
+        // Turn on the current LED
         leds[i].ON();
-        leds[NUM_LEDS - 1 - i].ON();
-
         vTaskDelay(100/portTICK_PERIOD_MS);
+        // Turn it off before moving to the next
+        leds[i].OFF();
 
+        // Move to the next position
         i += direction;
 
-        // Reverse direction at the ends
-        if (i < 0 || i >= NUM_LEDS / 2) {
+        // If it hits either end, reverse direction
+        if (i >= NUM_LEDS - 1 || i <= 0) {
             direction *= -1;
-            i += direction;
         }
     }
 }
