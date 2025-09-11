@@ -10,7 +10,7 @@ void app_main(void)
     LED led1(5); 
     LED led2(17); 
     while(1)
-    {        
+    {
         led1.ON();
         led2.OFF();
         vTaskDelay(500/portTICK_PERIOD_MS);
