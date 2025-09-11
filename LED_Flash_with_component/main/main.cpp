@@ -12,52 +12,32 @@ LED led6(21);
 LED led7(22); 
 LED led8(23); 
 
-void ALL_LED_OFF()
-{
-    led1.OFF();
-    led2.OFF();
-    led3.OFF();
-    led4.OFF();
-    led5.OFF();
-    led6.OFF();
-    led7.OFF();
-    led8.OFF();
-}
+LED leds[] = {led1, led2, led3, led4, led5, led6, led7, led8};
+const int NUM_LEDS = sizeof(leds) / sizeof(LED);
 
 extern "C" void app_main(void)
 {
     int i = 0;
+    int direction = 1; // 1 for inwards, -1 for outwards
     while(1)
     {        
-        switch(i)
-        {
-            case 0:
-            led1.ON();
-            break;
-            case 1:
-            led2.ON();
-            break;
-            case 2:
-            led3.ON();
-            break;
-            case 3:
-            led4.ON();
-            break;
-            case 4:
-            led5.ON();
-            break;
-            case 5:
-            led6.ON();
-            break;
-            case 6:
-            led7.ON();
-            break;
-            case 7:
-            led8.ON();
-            break;            
+        // Turn all LEDs off first
+        for(int j = 0; j < NUM_LEDS; j++) {
+            leds[j].OFF();
         }
+
+        // Turn on the two corresponding LEDs
+        leds[i].ON();
+        leds[NUM_LEDS - 1 - i].ON();
+
         vTaskDelay(100/portTICK_PERIOD_MS);
-        ALL_LED_OFF();
-        if(i++ >= 7) i = 0;
+
+        i += direction;
+
+        // Reverse direction at the ends
+        if (i < 0 || i >= NUM_LEDS / 2) {
+            direction *= -1;
+            i += direction;
+        }
     }
 }
