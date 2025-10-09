@@ -1,0 +1,18 @@
+dependencies:
+  LED:
+    component_hash: 1cce977f8d622ef0776ebf1f4ce850fa5ebf5448b4ee81a4aa31506930cb2596
+    dependencies: []
+    source:
+      git: https://github.com/Netrchanok/Week-10-Component-By.Pornet.git
+      path: S66030094/LED
+      type: git
+    version: b81c5f3a78961349578619bce8f049479389a923
+  idf:
+    source:
+      type: idf
+    version: 5.5.1
+direct_dependencies:
+- LED
+manifest_hash: 330b2d6dfa053f8f4369fc1d4002771432f0a0bcd512165dc66157faa82057c2
+target: esp32
+version: 2.0.0
