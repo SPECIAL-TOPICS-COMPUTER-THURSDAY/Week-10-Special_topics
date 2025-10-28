@@ -1,0 +1,4 @@
+dependencies:
+  LED:
+    git: https://github.com/SadPao0102/LED_Test.git
+    path: S66030243/LED

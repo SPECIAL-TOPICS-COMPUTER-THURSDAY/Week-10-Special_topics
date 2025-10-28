@@ -1,0 +1,18 @@
+dependencies:
+  LED:
+    component_hash: 2d284f28ce773a4b16fc9be14afb76c6935d7b9fd2f9d1e9bfd632fee2a0f41e
+    dependencies: []
+    source:
+      git: https://github.com/SadPao0102/LED_Test.git
+      path: S66030243/LED
+      type: git
+    version: cfcd417374f6f4a717e6a5208e0ef96f62d22e2a
+  idf:
+    source:
+      type: idf
+    version: 5.4.0
+direct_dependencies:
+- LED
+manifest_hash: d5060bd3b172d158bccfcf680a075db4973ef3d4b66e79da975f1f4367cded37
+target: esp32
+version: 2.0.0
